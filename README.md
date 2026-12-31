@@ -14,11 +14,17 @@ Data berasal dari perusahaan disimpan dalam file '/dataset/ecommerce_dataset_us.
 
 
 `InvoiceNo` — order identifier
+
 `StockCode` — item identifier
+
 `Description` — item name
+
 `Quantity`
+
 `InvoiceDate` — order date
+
 `UnitPrice` — price per item
+
 `CustomerID`
 
 Tidak terdapat informasi tentang kualitas data, sehingga kita harus eksplor data tersebut sebelum melakukan hipotesis.
